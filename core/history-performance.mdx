@@ -59,6 +59,8 @@ The review can include:
 
 Retina also reads the snapshots on either side of a transaction. Dollars sent into one of your tracked Polymarket wallets, or received from one, count as a move between your own wallets when that Polymarket wallet's value changed by the same amount. A token paid out of a protocol position you hold, in the amount that position held, counts as a protocol exit even when the transfer does not name the protocol. Money sent into a liquidity pool you hold counts as a move into that pool the same way: when transfers to one address between two snapshots add up, within $25 or 3%, to how much a pool in that wallet grew, they are the pool's deposits and do not count as money leaving.
 
+When you add a wallet, the balance it brings does not count as performance. Any part of that balance that came from your other tracked wallets since the previous snapshot, by a transfer or a bridge, counts as a move between your own wallets. On a wallet's own page, a bridge to or from another of your wallets counts as money moving out of or into that wallet.
+
 Retina shows uncertainty instead of turning an incomplete explanation into a precise claim.
 
 ## Activity
