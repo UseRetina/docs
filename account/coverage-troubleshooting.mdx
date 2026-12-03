@@ -43,6 +43,10 @@ Check the page label, source field, and freshness message before comparing value
 2. Open **Positions**, select the row in the latest snapshot, and choose **Leave out of new snapshots**.
 3. The position disappears at the next snapshot. To undo the choice before then, choose **Keep it** in the same row. After the next snapshot, open **Settings**, then **Portfolio settings**, then **Hidden positions**, and choose **Bring back**. When the source stops reporting the position, for example after the deposit is withdrawn, Retina removes it from **Hidden positions** by itself.
 
+## A token you never bought shows a large value
+
+Some tokens arrive in a wallet unasked, with a price that no buyer would pay. Retina leaves a wallet token out of your total when its name carries a web address or claim text, or when no market for it exists and the data source has not verified it. When a token is worth more than three times the largest market for it, Home asks whether to count it: choose **Count it** or **Leave it out**. Your answer applies from the next snapshot. Tokens Retina left out are listed in **Settings**, **Portfolio settings**, **Junk tokens**, each with **Count it**.
+
 ## A value changed unexpectedly
 
 Open **What Changed** and review wallet activity. For an automatic snapshot, open **Updates**. The review identifies each token or protocol balance, the wallets that changed, and their previous and proposed values. Choose **Use this value** for a change you recognize and **Check again** for a balance that needs a fresh read.
