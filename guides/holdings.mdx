@@ -35,7 +35,7 @@ If a detected position is wrong, for example a deposit you already withdrew, sel
 
 A data source sometimes keeps listing a protocol position after you withdraw it. Retina leaves that position out when the wallet received back at least 99% of its amount from the same protocol and chain after the source last updated it, and put none back. A partial withdrawal keeps the position.
 
-Use **+ Add position** for a manual holding. Editing a manual position changes the current portfolio and future snapshots.
+Use **Add** in the Positions view for a manual holding. Editing a manual position changes the current portfolio and future snapshots.
 
 When a snapshot starts tracking a position you entered by hand, Retina removes the manual entry, so the same holding is counted once. Retina does this when the tracked amount in the same protocol and wallet is within 1% of your entry, or, with **Remove this entry when Retina starts tracking the position** switched on (the default), between 80% and 125% of it, because an amount typed by hand drifts from the live value. Home and the Positions view name the entry that was removed, and ask what to do when the amounts differ more than that. Choose **Keep both** for different holdings. The **Manual** source filter lists every position you entered by hand.
 
@@ -53,12 +53,6 @@ A protocol's own token in a wallet appears under that protocol. JLP in a Solana 
 
 ## Export options
 
-The export menu can produce:
-
-- A text file of tracked addresses
-- A full Retina backup in JSON
-- A filtered positions CSV from the Positions view
-
-Use the full JSON backup when you need a restorable copy. CSV is intended for analysis outside Retina.
+**Export**, the download icon in the Positions view, downloads the filtered positions as CSV for analysis outside Retina. The same icon on Wallets and History saves your addresses or a full backup.
 
 Last verified: 25 November 2026.
