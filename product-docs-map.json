@@ -9,6 +9,7 @@
     "core/history-performance": ["dashboard.html", "retina-activity.js", "retina-cloud.js"],
     "core/cloud-automatic-updates": ["retina-cloud.js", "functions/_shared/cloud-api.js", "functions/_shared/scheduler.js", "functions/_shared/snapshot-runner.js", "functions/_shared/notifications.js"],
     "guides/home": ["dashboard.html", "retina-activity.js"],
+    "guides/insights": ["dashboard.html", "retina-insights.mjs", "retina-insights-view.mjs"],
     "guides/holdings": ["dashboard.html", "setup.html", "snapshot-engine.js"],
     "guides/yield-maturities": ["dashboard.html", "snapshot-engine.js"],
     "guides/polymarket": ["dashboard.html", "snapshot-engine.js", "functions/_shared/snapshot-runner.js"],
