@@ -45,7 +45,7 @@ Polymarket wallets have a similar exception. When a Polymarket wallet still cann
 
 ## Review before saving
 
-Retina checks whether required sources returned complete results and whether large changes can be explained. A change that a transaction Retina captured accounts for, such as a withdrawal from a protocol, is explained and does not pause the snapshot. A network's own coin, such as ETH or BNB, has no token contract, so Retina matches its transfers by the coin's symbol on that network.
+Retina checks whether required sources returned complete results and whether large changes can be explained. A change that a transaction Retina captured accounts for, such as a withdrawal from a protocol, is explained and does not pause the snapshot. A network's own coin, such as ETH or BNB, has no token contract, so Retina matches its transfers by the coin's symbol on that network. A holding that falls while another holding of the same token rises by about the same dollar amount is also explained, in any of your wallets. For example, reUSDe taken out of a Pendle market and kept as reUSDe in a wallet, or put in a new reUSDe market, does not pause the snapshot. Adding or removing a wallet changes the total by that wallet's balance and is never asked about.
 
 For a capture that runs in your browser, you may be asked to:
 
