@@ -9,7 +9,7 @@ Sign in to Retina and select **Insights** in the navigation. You can also [open 
 
 Choose a snapshot in the top bar. Select **Previous** to compare the last two saved snapshots through the one you selected. Use a longer period to see weekly changes, calendar patterns, or comparisons by wallet, chain, protocol, and token where enough history exists.
 
-The daily income estimate and yield coverage describe the snapshot you selected. Use **?** beside either figure for the date and calculation. Select the **Yield coverage** figure for a list of balances missing from daily income. Use **Unmeasured** to see balances excluded from the estimate. Use **Measured** to see each protocol’s daily contribution. Select a protocol to see individual positions. Measured positions show APY, the measurement period, and estimated daily income or cost. Search by token, chain or wallet, then use **All protocols** to return. Debt coverage shows how much borrowing has a measured cost. Missing costs can make income look too high. For earnings over a period, open **History**.
+The daily income estimate and yield coverage describe the snapshot you selected. Use **?** beside either figure for the date and calculation. Select the **Yield coverage** figure for a list of balances missing from daily income. Use **Unmeasured** to see balances excluded from the estimate. Use **Measured** to see each protocol’s daily contribution. Select a protocol to see individual positions. Measured positions show APY, the measurement period, and estimated daily income or cost. Search by token, chain or wallet, then use **All protocols** to return. Smaller balances stay in the totals. Search for them or select **Show smaller balances** to see them. Debt coverage shows how much borrowing has a measured cost. Missing costs can make income look too high. For earnings over a period, open **History**.
 
 **What drove the change** shows the starting and ending balances. Recorded money in and out can offset each other. Smaller price changes are grouped separately from the amount the records cannot explain.
 
@@ -25,7 +25,7 @@ Ask “What needs my attention?” in **Ask Retina** to see up to three open ite
 
 Select the date under the projection to open **Forecast breakdown**. For an income forecast, price changes apply to starting units. Retina values changes in units at the assumed ending price. The breakdown shows the effect of borrowing and flags any debt with missing rates. Expected airdrops appear separately. Ask “What drives my forecast?” for the same figures.
 
-Select **Edit forecast**. Use **Snapshot window** to choose which saved snapshots set the starting rates or trend. **Earned income** uses measured rates from that window and assumes yield continues after maturity. **Balance trend** includes transfers. **Days ahead** and **Forecast date** set the same target. Switch between projected **Portfolio value** and **Daily earnings** on the forecast card.
+Select **Edit forecast**. Use **Snapshot window** to choose which saved snapshots set the starting rates or trend. **Earned income** uses measured rates from that window and assumes yield continues after maturity. When a position with an established rate misses one or two measurements, the forecast can use a recent estimate for up to three days. Look for **Includes recent estimates** and open the breakdown to see the amount and oldest date. These estimates do not count as measured income. **Balance trend** includes transfers and requires an explicit selection. **Days ahead** and **Forecast date** set the same target. Switch between projected **Portfolio value** and **Daily earnings** on the forecast card.
 
 Enter a **Supply APY** to apply a rate to positive balances, including cash and spot holdings. Rates set under **Asset assumptions** take priority, and borrowing costs still apply. Enter an expected dollar price for an asset with an available price. USD has an APY field only.
 
@@ -33,6 +33,8 @@ Open **Expected airdrops** inside the editor. Enter an expected payment or estim
 
 The sections you see depend on your holdings and the evidence available. In **Liquidity**, select **Record pending payout** to track funds you expect after requesting a withdrawal. The entry records the expected amount and collection status.
 
-In **Explore yields**, select a wallet holding and enter a minimum pool size to filter available quotes. Sort by **Pool size** or **Quoted APY**. Select **View all** when more than three match. Ask “Which pools match my holdings?” for up to ten results in that order. Select **Compare a switch** to estimate the impact of fees and days without earnings.
+In **Explore yields**, select a wallet holding and enter a minimum pool size to filter available quotes. Sort by **Pool size** or **Quoted APY**. Select **View all** when more than three match. Ask “Which pools match my holdings?” for up to ten results in that order. Explore yields checks supported wallet holdings worth at least $25. A matching symbol and chain do not verify a token contract or your eligibility. Check the fetch date and, where available, compare quoted APY with the 30-day average and the contribution from rewards.
 
-Last verified: 8 December 2026.
+Select **Compare a switch** and enter the current APY, fees, wait and time horizon. **Compare outcomes** shows the difference versus staying. When several pools qualify, the table uses the same costs and wait for each. Check actual fees, access and withdrawal terms separately. Amounts above 1% of a pool’s deposits need a quote for your deposit size.
+
+Last verified: 14 December 2026.
