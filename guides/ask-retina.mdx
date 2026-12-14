@@ -9,6 +9,8 @@ Retina calculates portfolio values with deterministic local tools. An AI mode ca
 
 ## What you can ask
 
+Ask "What is my portfolio made of?" for assets or "Where are my funds deployed?" for protocols. Ask "What was my measured APY over the past 30 days?" to compare earnings with quotes.
+
 Examples include:
 
 - How much ETH exposure do I have?
@@ -19,9 +21,7 @@ Examples include:
 - What changed since the previous snapshot?
 - How did my portfolio do this week compared with the week before?
 - Which chain grew the most since 1 October?
-- Which protocols are my largest exposures?
 - Which positions have the lowest APY?
-- What did my farms actually earn, beside what they quote?
 - How much did I earn last week, and which day earned the most?
 - When did I last add money, and when did I last take some out?
 - How much gold do I own?
@@ -36,7 +36,7 @@ Ask “What needs my attention?” for up to three items from **Insights** → *
 
 “Why did my balance change?” uses the Insights period. Add “over the last 7 days” for a week. Ask separates identified causes from unexplained changes.
 
-For a wallet-specific search, ask “Find me good farms for my holdings”. For a broader search, specify an asset, chain and minimum pool size. A screen for pools without incentive rewards requires reported reward APY close to zero. Missing reward data does not qualify.
+Ask “Find me good farms for my holdings”. For other pools, specify asset, chain and minimum size. Incentive-free searches require reported reward APY near zero.
 
 Ask “Where does my income come from?” then “By position?” or “What about borrowing costs?”. Try “What is missing?” for unmeasured balances. “Which farms are underperforming?” finds sustained gaps against quotes.
 
@@ -50,7 +50,7 @@ A question about how your portfolio is spread, such as asset exposure or a break
 
 ## Quoted and earned rates
 
-Ask what a position actually earned and the answer adds [Earned APY](/guides/yield-maturities#earned-apy) beside the quoted rate. A position without enough history to measure shows **Not measured**.
+Ask what a position actually earned and the answer adds [Earned APY](/guides/yield-maturities#earned-apy) beside the quoted rate. The annualized rate excludes borrowing costs. A position without enough history to measure shows **Not measured**.
 
 ## Earnings
 
