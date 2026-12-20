@@ -47,12 +47,14 @@ Search by name, filter by asset or chain, and sort by value, APY, positions, or 
 
 Deposits Retina can place in another protocol's product appear under that protocol. For example, a deposit of Tori's trUSD in an Upshift vault appears under Tori.
 
-A loop stays in the protocol you borrow from. When a wallet deposits collateral in a lending protocol such as Morpho and borrows against it on the same chain, the collateral appears under that lending protocol beside the debt, so the protocol shows the loop's net value. A Pendle PT used this way, such as PT-reUSD in Morpho, appears under Morpho. Held without a loan, the same PT appears under its issuer, such as Re. A position on Pendle has the type Pendle PT, Pendle YT or Pendle LP.
+A lending loop groups collateral and debt under the lending protocol to show its net value. A PT-reUSD used as collateral appears with that loan. Held directly, it appears under Re. Pendle positions distinguish PT, YT and LP.
 
-A protocol's own token in a wallet appears under that protocol. JLP in a Solana wallet appears under Jupiter Perps with the JLP pool's quoted APY, and wiTRY on MegaETH appears under Brix. When a provider reports one deposit both as a protocol position and as the vault token in your wallet, Retina counts it once. A Strata tranche token such as jrUSDat appears once, under Strata.
+Wallet tokens can appear under their protocols, including JLP under Jupiter Perps with its quoted APY and wiTRY under Brix. Retina counts a deposit reported as both a vault token and a protocol position once, including jrUSDat under Strata.
+
+Kamino Vaults on Solana can show an empty wallet token account while the shares are staked. Retina checks both the wallet and active Kamino farm balances, then prices those shares using Kamino's vault data. A fresh snapshot can pick up a previously missing vault. Earlier snapshots keep their saved values.
 
 ## Export options
 
 **Export**, the download icon in the Positions view, downloads the filtered positions as CSV for analysis outside Retina. The same icon on Wallets and History saves your addresses or a full backup.
 
-Last verified: 25 November 2026.
+Last verified: 20 December 2026.
