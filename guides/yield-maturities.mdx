@@ -15,11 +15,11 @@ The Yield Table on Home shows yield-bearing positions with:
 - **Earned APY**, what the positions actually made
 - **Est. / Day**, income per day estimated from the Earned APY where Retina measured one, and from the quoted APY otherwise
 
-Hover a quoted rate to see the markets or pools behind it and where the rate comes from, such as DefiLlama or Pendle.
+Open a quoted rate to see its source. Pendle quotes over an hour old show the saved time in UTC.
 
 Filter by wallet or chain and hide small positions. When a provider does not supply a reliable APY, you can add a manual value.
 
-The table contains protocol positions. Free wallet balances stay in portfolio totals without appearing as yield protocols. A dash means Retina does not have a current reliable rate; stale zero rates, non-positive provider rates, and expired markets are not presented as current yield.
+Wallet balances count toward portfolio value. A dash means no reliable rate. Retina matches Pendle markets by address and chain. Older records need a unique token, chain and maturity match. Yield tokens never inherit principal token rates.
 
 The **Totals** row averages each rate over the money that has one. A position showing a dash is left out, because its rate is unknown; a known rate of 0% still counts. Hover a total to see how much it covers. In the percentage view, the hover shows a share instead of an amount.
 
