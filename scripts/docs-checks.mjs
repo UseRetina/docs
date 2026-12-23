@@ -32,6 +32,16 @@ const fileRoutes = mdxFiles.map(file => file.slice(0, -4));
 const navRoutes = (config.navigation?.groups || []).flatMap(group => navigationPages(group?.pages || []));
 const routeSet = new Set(fileRoutes);
 
+// An unrelated commit once deleted the logo, the tab icon and .mintignore, and
+// the site showed a broken image for ten weeks.
+for (const file of [config.logo?.light, config.logo?.dark, config.favicon].filter(file => file?.startsWith?.('/'))) {
+  if (!fs.existsSync(path.join(root, file))) errors.push(`docs.json points to a missing file: ${file}`);
+}
+const ignored = fs.existsSync(path.join(root, '.mintignore')) ? fs.readFileSync(path.join(root, '.mintignore'), 'utf8').split('\n') : [];
+for (const file of ['AGENTS.md', 'docs-meta.json', 'product-docs-map.json']) {
+  if (!ignored.includes(file)) errors.push(`.mintignore must keep ${file} off the public site`);
+}
+
 for (const route of navRoutes) {
   if (!routeSet.has(route)) errors.push(`Navigation points to missing page: ${route}`);
 }
