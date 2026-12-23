@@ -21,13 +21,11 @@ While signups are closed, joining the waitlist stores only your email address, e
 
 ## Payments are a separate action
 
-Paying for or cancelling a plan is separate from tracking and sign-in. Retina presents a wallet transaction only after you explicitly start payment or cancellation from the plan page. Your wallet shows the transaction for approval.
+Paying for a plan is separate from tracking and sign-in. Retina presents a wallet transaction only after you explicitly start payment from the plan page. Your wallet shows the transaction for approval.
 
 Retina never receives a seed phrase or private key. For billing, Retina stores the public payer address, order, payment reference or transaction identifier, paid-through date, and account entitlement needed to prove and manage access.
 
 Onchain payments are public. A routing service can also see the payment request it processes. The payment wallet does not become a tracked portfolio address unless you add it separately.
-
-An automatic EVM subscription uses a USDC allowance for its specific membership contract. Cancelling asks the wallet to remove that allowance. It does not grant Retina general wallet permissions.
 
 ## Browser and account copies
 
@@ -59,13 +57,11 @@ Choose the mode that matches the question and your privacy preference.
 
 ## Account deletion
 
-Stop future renewals before deleting an account. Retina will not delete the account while its payment wallet can still renew a subscription.
-
 Deleting your Retina account revokes access immediately and schedules deletion of saved portfolio data, sign-in identities, and access grants. Data stored only in the current browser remains until you clear or replace it.
 
 Payment records are handled separately, because they are what a later dispute is settled from. Retina removes the payment identity straight away: wallet addresses, the details submitted at checkout, and the sender of any payment received. The amount, plan, date, and network remain as payment evidence and identify nobody. The blockchain transaction reference is kept for twelve months, so a payment can still be traced if you ask about it after the account is gone, and is removed after that.
 
-If a paid plan ends without being renewed, Retina keeps the data for 90 days and tells you before removing it. If Retina holds no way to reach you, neither an email address nor a linked messaging account, that message cannot be sent, so the data is kept for a year from the end of the plan and then removed. The ended-plan screen shows the same information to anyone who signs in during that time.
+If a paid plan ends, Retina keeps the data for at least 90 days and tells you before removing it. If Retina holds no way to reach you, neither an email address nor a linked messaging account, that message cannot be sent, so the data is kept for a year from the end of the plan and then removed. The ended-plan screen shows the same information to anyone who signs in during that time.
 
 Download a full backup first when you want a recoverable copy.
 
