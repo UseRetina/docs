@@ -6,7 +6,7 @@ description: "Read the active snapshot on Retina's Home page: portfolio total, h
 
 Home summarizes the active snapshot. Use the snapshot selector in the top bar to change the point in time you are viewing.
 
-Two buttons at the top right hold choices. The gear opens **Settings**, which also links to editing your wallets and accounts. The account button opens **My Account**, with your sign-in, your plan, sign-in methods, signing out and account deletion. On a phone, both are in the top-right menu. Settings lists its sections (Snapshots, Notifications, Portfolio and Appearance) beside the one open; on a phone they are a row of tabs. Retina opens the section you used last on this device.
+Two buttons at the top right hold choices. The gear opens **Settings**, which also links to editing your wallets and accounts. The account button opens **My Account**, with your sign-in, your plan, sign-in methods, signing out and account deletion. On a phone, both are in the top-right menu.
 
 Find **Help** above **Updates**, or under **More** on phones.
 
@@ -16,7 +16,11 @@ The top of the page shows total portfolio value and the selected change measure.
 
 Retina also shows counts for positions, protocols, and tracked on-chain wallets. When the portfolio borrows, a line under the total shows how much is supplied and how much is borrowed.
 
-Beside the total are **Next snapshot**, **Metals** and the **Watchlist**. On a phone they sit in one row under the total; swipe it sideways to see the Watchlist. **Next snapshot** also shows how many manual snapshots are left today.
+Beside the total are **Next snapshot**, **Metals** and the **Watchlist**. **Next snapshot** also shows how many manual snapshots are left today.
+
+## When something needs you
+
+Up to three lines appear under the total: a loan within five percentage points of its liquidation limit, a holding past its end date, money that ends within seven days, a date you asked Ask Retina to remember, a redemption or rewards ready to claim, and stablecoins that earn nothing. Each opens the page for it. Setting a finding aside in **Review** on Insights removes its line too. The lines appear on the latest snapshot only.
 
 ## Percentage view
 
@@ -41,17 +45,17 @@ A position you left out of new snapshots is not counted as a movement. Select **
 
 ## Allocation and liquidity
 
-**Asset allocation** groups positions by economic exposure, **Chain distribution** groups value by network, and **Top protocols by value** shows the largest concentrations. Bars match the printed share. Rows under $500 and 1%, plus rows beyond eight, go into **Other**. The Home allocation cards balance their row counts by grouping extra rows. Select or hover over **Other** for the breakdown. See **Latest asset split** on History. Select a row in **Top protocols by value** to open that protocol.
+**Asset allocation** groups positions by economic exposure, **Chain distribution** groups value by network, and **Top protocols by value** shows the largest concentrations. Bars match the printed share. Rows under $500 and 1%, plus rows beyond eight, go into **Other**. Select or hover over **Other** for the breakdown. See **Latest asset split** on History. Select a row in **Top protocols by value** to open that protocol.
 
 For a portfolio that borrows, these sections show what is held, and the borrowing appears under the portfolio total.
 
 ## Maturities
 
-**Upcoming maturities** lists positions approaching an unlock, redemption, or resolution date. Its counts match the Maturities page, because both follow the same **Hide dust** setting. Select a group to open it. Under the groups, the next four unlock dates show their amounts and days left. Open the [Yield and maturities](/guides/yield-maturities) guide for the full schedule.
+**Upcoming maturities** lists positions approaching an unlock, redemption, or resolution date. Select a group to open it. Under the groups, the next four unlock dates show their amounts and days left. Open the [Yield and maturities](/guides/yield-maturities) guide for the full schedule.
 
 ## Yield table
 
-The Yield Table lists protocol positions with their value, **Quoted APY**, **Earned APY**, and **Est. / Day**. Quoted APY is the rate on offer now. Earned APY measures changes over 30 days and can include valuation effects. See [how Earned APY is measured](/guides/yield-maturities#earned-apy). Home and Protocols divide each position’s annual estimate by 365, using its measured rate first, then its own quote. Unrated balances contribute nothing to the estimate. Hover a column heading for a short explanation, and hover a quoted rate to see which markets or pools it combines and where the rate comes from. Quoted rates refresh on their own every 30 minutes, and a rate source that does not answer is asked again within seconds. On a phone, each protocol is one line with its value, Earned APY and estimated daily income; tap a line to see its quoted APY and estimate in place, and select **Open** with the protocol's name to go to its page. On a phone, every list sorts from **Sort by** under **Filters**.
+The Yield Table lists protocol positions with their value, **Quoted APY**, **Earned APY**, and **Est. / Day**. Quoted APY is the rate on offer now. Earned APY measures changes over 30 days and can include valuation effects. See [how Earned APY is measured](/guides/yield-maturities#earned-apy). **Est. / Day** is what a position makes in one day at its measured rate, or at its quote when nothing is measured, minus borrowing costs where Retina could measure them. Unrated balances contribute nothing to the estimate. Hover a column heading for a short explanation, and hover a quoted rate to see which markets or pools it combines and where the rate comes from. Quoted rates refresh on their own every 30 minutes, and a rate source that does not answer is asked again within seconds. On a phone, a heading names the columns and each protocol is one line with its value, Earned APY and estimated daily income; tap a line to see its quoted APY and estimate in place, and select **Open** with the protocol's name to go to its page. On a phone, every list sorts from **Sort by** under **Filters**.
 
 You can:
 
@@ -60,7 +64,7 @@ You can:
 - Refresh supported yield data
 - Type your own APY. Select the empty Quoted APY cell, or select a rate to change it. On a phone, tap the protocol first. Clear the field to return to the quoted rate.
 
-APY and daily income are estimates. Rates change, and a displayed APY does not guarantee future return. Estimated daily income is earned on what you supply and does not subtract the cost of borrowing.
+APY and daily income are estimates. Rates change, and a displayed APY does not guarantee future return. 
 Retina shows a dash when a current reliable rate is unavailable, including stale zero rates and expired markets.
 
 ## Metals and watchlist
