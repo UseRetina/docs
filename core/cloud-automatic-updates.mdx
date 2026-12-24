@@ -41,6 +41,12 @@ Your first snapshot's summary offers the email switches once.
 
 Maturity reminders are off until you turn them on. You choose up to two reminders, each from 0 to 90 days before the date; the default is one a week before and one on the day.
 
+Three more kinds start switched off:
+
+- **Loan close to its limit.** Retina checks supported loans about every five minutes, between snapshots. One message arrives when a loan comes close to its limit, and another only if it gets clearly closer. If Retina loses sight of such a loan for an hour, it tells you once.
+- **Something you hold is hit.** A message when a security incident is reported at a protocol you hold money in, or when a stablecoin you hold trades under $0.98 on two price sources for about half an hour. It names its source and the date.
+- **Your week, every Sunday.** On Telegram, on Sunday evening in your time zone: your total, what changed since the week before, what matures next, and the days without a snapshot. The first one comes after five days of snapshots.
+
 ## Review protection
 
 Retina does not add a partial automatic result to history, and it tries to complete each update before asking you. The wallets in one snapshot can be read up to two hours apart.
@@ -59,17 +65,15 @@ Retina does not add a partial automatic result to history, and it tries to compl
 
 Open **Updates** when Retina reports that a snapshot needs review. Review each listed balance, recheck selected wallets, save the snapshot when the values are correct, or discard the unsaved snapshot.
 
-The review shows the previous snapshot and the one being reviewed, each with its number and total, then identifies each balance that caused the pause and why it did. A token can include its contract address. A protocol summary is labelled with its protocol because it may not represent a single token contract. Each changed wallet shows its label, shortened address, previous value, new value, and contribution to the change. Other wallets holding the same balance are listed as unchanged.
+The review shows the previous snapshot and the one being reviewed, each with its number and total, then identifies each balance that caused the pause and why it did. Each changed wallet shows its label, shortened address, previous value, new value, and contribution to the change.
 
-When a wallet did not load completely, its row says what did not load and what that means for the total, with the wallet's value last time and now, and where the change came from. Changes in Polymarket and metals count as ordinary movement and never pause a snapshot on their own.
+When a wallet did not load completely, its row says what did not load and what that means for the total, with the wallet's value last time and now, and where the change came from. Changes in Polymarket and metals never pause a snapshot.
 
-A snapshot saved while a wallet did not load completely gets a note in **Updates**. The note names the wallet, says what did not load, and stays until you dismiss it. A read that cannot change a wallet's value, such as an optional detail read or the read of the wallet's activity, never creates a note.
+A snapshot saved while a wallet did not load completely gets a note in **Updates**. The note names the wallet, says what did not load, and stays until you dismiss it.
 
 When wallets did not load completely, the review offers **Check again now**, **Save as it is** and **Discard** for the whole snapshot. For a balance that changed sharply, choose **Use this value** or **Check again** for each one; Retina rechecks only the wallets connected to the balances you selected and saves the snapshot after the remaining checks pass.
 
 **Check again** is available for 1 hour and 55 minutes after a snapshot's wallets were first read; a later read would put a later balance into an older snapshot. An older review offers **Save snapshot**, which keeps the values as read, and **Discard snapshot**, which leaves that time out of history. When a wallet did not load completely, **Discard snapshot** is highlighted, so every saved total stays complete.
-
-Closing **Updates** or dismissing the notice on Home does not stop an active check.
 
 ## Snapshot allowances
 
@@ -81,14 +85,14 @@ The account panel shows your total address, daily capture, and retained-history 
 | Range | 8 | 2 | 1 | 5,000 |
 | Horizon | 50 | 2 | 1 | 5,000 |
 
-The address limit applies across EVM, Solana, and Polymarket sources together. An automatic slot becomes available for manual use when no automatic run can still use it that day. The **Next Snapshot** card on Home counts that slot in the **Manual** row and shows only the automatic capacity still scheduled for today. The **+ Snapshot** choice, setup, capture reservation, and final save use the same effective allowance. Retina keeps successful captures at least 1 hour apart.
+The address limit applies across EVM, Solana, and Polymarket sources together. An automatic slot becomes available for manual use when no automatic run can still use it that day. The **Next Snapshot** card on Home counts that slot in the **Manual** row and shows only the automatic capacity still scheduled for today. Retina keeps successful captures at least 1 hour apart.
 
-Interactive wallet checks and automatic captures share a separate account data allowance. Retina applies it on the server before contacting a portfolio provider. A failed or interrupted pass has recovery headroom, while repeated checks cannot run without limit. The visible error states when this daily data allowance has been used.
+Interactive wallet checks and automatic captures share a separate account data allowance. Retina applies it on the server before contacting a portfolio provider.
 
 See [Plans and pricing](/account/pricing).
 
 ## If sync is interrupted
 
-Retina keeps the last durable browser copy. Open **Updates** to retry backup or resolve a version conflict. Download a full backup before choosing a replacement when you want an extra recovery copy.
+Retina keeps the last durable browser copy. Open **Updates** to retry backup or resolve a version conflict. Download a full backup first for an extra copy.
 
-Last verified: 14 August 2026.
+Last verified: 24 December 2026.
