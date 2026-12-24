@@ -5,7 +5,7 @@ description: "Understand account sync, multi-device restore, automatic snapshots
 
 Retina keeps a browser working copy and a cloud account copy of a signed-in portfolio. New snapshots sync to the account so your history can be restored elsewhere.
 
-Automatic portfolio updates are optional. Cloud history does not require you to turn on a schedule.
+Automatic updates are optional.
 
 ## Use Retina on another device
 
@@ -32,8 +32,6 @@ waiting for your review, or needs another try.
 
 Notifications arrive by email, and on Telegram once you connect a chat in **Settings**. Under **Notifications**, each kind of message has its own row with a switch for email and a switch for Telegram. Snapshot messages cover successful updates, failed updates and updates waiting for review.
 
-Your first snapshot's summary offers the email switches once.
-
 Maturity reminders are off until you turn them on. You choose up to two reminders, each from 0 to 90 days before the date; the default is one a week before and one on the day.
 
 Four more kinds start switched off:
@@ -50,7 +48,6 @@ Retina does not add a partial automatic result to history, and it tries to compl
 - A wallet that did not load completely is read again in the same run, about 1.5 and 8 minutes later.
 - When the source for a whole chain is down, Retina keeps trying that chain for up to 100 minutes.
 - A wallet still incomplete after that is read again 15, 30, 50, 75 and 100 minutes after the snapshot started. A read that completes it saves the snapshot at its own time.
-- Retina asks you only when those reads are spent.
 
 - A balance change waits for your review only at 5% of the portfolio and $5,000; a smaller one is saved with its reason.
 - Later automatic updates can continue while an earlier capture waits for review.
@@ -59,7 +56,7 @@ Retina does not add a partial automatic result to history, and it tries to compl
 - A capture paused by a different change gets its own review. Save or discard the earlier review first, so both captures can stay in history.
 - An unsaved capture taken before a snapshot that is already saved can no longer be added to history, and Retina removes that capture from **Updates**.
 
-Open **Updates** when Retina reports that a snapshot needs review. Review each listed balance, recheck selected wallets, save the snapshot when the values are correct, or discard the unsaved snapshot.
+Open **Updates** when Retina reports that a snapshot needs review.
 
 The review shows the previous snapshot and the one being reviewed, each with its number and total, then identifies each balance that caused the pause and why it did. Each changed wallet shows its label, shortened address, previous value, new value, and contribution to the change.
 
@@ -89,6 +86,6 @@ See [Plans and pricing](/account/pricing).
 
 ## If sync is interrupted
 
-Retina keeps the last durable browser copy. Open **Updates** to retry backup or resolve a version conflict. Download a full backup first for an extra copy.
+Retina keeps the last durable browser copy. Open **Updates** to retry backup or resolve a version conflict.
 
 Last verified: 24 December 2026.
