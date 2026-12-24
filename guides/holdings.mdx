@@ -1,13 +1,11 @@
 ---
 title: "Wallets, positions, and protocols"
-description: "Move from a portfolio total to the wallet, position, token, and protocol that explains it, across EVM, Solana, and Hyperliquid, with export options."
+description: "Move from a portfolio total to the wallet, position, token, and protocol that explains it, across EVM, Solana, Bitcoin, and Hyperliquid."
 ---
-
-These 3 views show what you own, where it is, and how it is structured.
 
 ## Wallets
 
-The Wallets view groups value across EVM, Solana, and Hyperliquid sources. Each wallet row shows its label, address, networks, position count, value, and portfolio weight.
+The Wallets view groups value across EVM, Solana, Bitcoin, and Hyperliquid sources. A Hyperliquid account includes its separate markets and HYPE waiting in staking. Each wallet row shows its label, address, networks, position count, value, and portfolio weight.
 
 Open a wallet to inspect:
 
@@ -25,17 +23,21 @@ The spot holdings section combines matching tokens across wallets. Open a token 
 
 The Positions view is the most detailed portfolio table: detected and manual positions from the current snapshot, with an option to include earlier snapshots. On a phone, each position is one line with its token, protocol, wallet, value, Earned APY and maturity; tap a line to see the position's details under it.
 
-Filter by wallet, chain, protocol, asset, position type, or source. Search token names, protocols, and notes. Hide dust and export the filtered result as CSV.
+Filter by wallet, chain, protocol, asset, position type, or source. Search token names, protocols, and notes. Hide dust, and select **Export** to download the filtered result as CSV.
 
 Select a row for its amount, value, protocol, maturity, APY, liquidity, wallet and source. When the source names the vault or market a position sits in, such as a Morpho vault, that name appears under the token from the next snapshot on. Lending and borrowing positions also show the health factor, loan to value, and liquidation threshold that the protocol reports.
 
 A liquidity pool position appears as one row named by its pair, such as USDC/USDT or WETH/USDC, with the tokens the pool holds for you listed under the name. Its mix of tokens changes with every trade in that pool, so What Changed and History compare the pool as one position and never report a change in its mix alone. In Asset allocation, each token in a pool counts in its own asset class, so a WETH/USDC pool adds to both ETH and USD.
 
+For Uniswap V3 and exchanges built like it, open the position for its price range, whether it is in range, and its unclaimed fees. Uniswap V4 shows no range.
+
+Details also show the profit since Retina first saw the position, split into yield, price and trading fees where possible. Money added or taken out is not counted. Retina shows no profit when your history does not explain every change.
+
 If a detected position is wrong, for example a deposit you already withdrew, select it in the latest snapshot and choose **Leave out of new snapshots**. Retina leaves that one position out from the next snapshot on, in that wallet only, and saved snapshots keep what they recorded. To undo it before the next snapshot, choose **Keep it** in the same row. After the next snapshot, the position is listed in **Settings**, under **Portfolio settings**, **Hidden positions**, with **Bring back**. When the source stops reporting the position, Retina removes it from that list.
 
 A data source sometimes keeps listing a protocol position after you withdraw it. Retina leaves that position out when the wallet received back at least 99% of its amount from the same protocol and chain after the source last updated it, and put none back.
 
-In Positions, select **Add**. Choose a tracked wallet to follow renames, or type a standalone name.
+To enter a position by hand, select **Add** in Positions.
 
 When a snapshot starts tracking a position you entered by hand, Retina removes the manual entry, so the same holding is counted once. Retina does this when the tracked amount in the same protocol and wallet is within 1% of your entry, or, with **Remove this entry when Retina starts tracking the position** switched on (the default), between 80% and 125% of it. Home and the Positions view name the entry that was removed, and ask what to do when the amounts differ more than that. Choose **Keep both** for different holdings. The **Manual** source filter lists every position you entered by hand.
 
@@ -47,7 +49,7 @@ A loan's limit is the point where the protocol can sell the collateral to repay 
 
 ## Protocols
 
-Open a protocol for its history. Chart gaps mark missing records between observations. The balance then is unknown. Each card summarizes value, position count, asset exposure, [Earned APY](/guides/yield-maturities#earned-apy), and estimated daily income where available. Unmeasured rates show the quoted APY, marked **Quoted**. Point at a rate or tap it to see the Earned APY beside the quoted APY and the markets that quote it; sorting by APY uses the rate each card shows. A protocol's page also shows what any borrowing cost, an APY for each position, and an [Earnings calendar](/core/history-performance#earnings) for that protocol. A wallet's pool position in one Exponent or Pendle market and that market's YT and PT form one row; its arrow shows each part.
+Open a protocol for its history. Gaps in its chart mark missing records. Each card summarizes value, position count, asset exposure, [Earned APY](/guides/yield-maturities#earned-apy), and estimated daily income where available. Unmeasured rates show the quoted APY, marked **Quoted**. Point at a rate or tap it to see both and the markets that quote it. A protocol's page also shows what any borrowing cost, an APY for each position, and an [Earnings calendar](/core/history-performance#earnings) for that protocol. A wallet's pool position in one Exponent or Pendle market and that market's YT and PT form one row; its arrow shows each part.
 
 Search by name, filter by asset or chain, and sort by value, APY, positions, or name.
 
@@ -57,10 +59,6 @@ A lending loop groups collateral and debt under the lending protocol to show its
 
 Wallet tokens can appear under their protocols, including JLP under Jupiter Perps with its quoted APY and wiTRY under Brix. Retina counts a deposit reported as both a vault token and a protocol position once, including jrUSDat under Strata.
 
-Kamino Vaults on Solana can show an empty wallet token account while the shares are staked. Retina checks both the wallet and active Kamino farm balances, then prices those shares using Kamino's vault data. A fresh snapshot can pick up a previously missing vault.
-
-## Export options
-
-**Export**, the download icon in the Positions view, downloads the filtered positions as CSV.
+Kamino Vaults on Solana can show an empty wallet token account while the shares are staked. Retina checks both and prices the shares using Kamino's vault data.
 
 Last verified: 24 December 2026.

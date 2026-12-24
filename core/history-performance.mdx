@@ -20,9 +20,11 @@ You can inspect:
 - Polymarket and locked-capital changes
 - The snapshot ledger, with open, rename, select, export, and delete actions; on a phone, each snapshot is one line, and tapping it opens the snapshot
 
-The **Wallet tokens, past year** card adds up the tokens held across your EVM and Solana wallets over the last 12 months, including the time before your first snapshot, so a new portfolio already has a year of context. A dashed line marks when you joined Retina. Deposits in protocols are not included, so this line can sit well below your portfolio value.
+The **Wallet tokens, past year** card adds up the tokens held across your EVM and Solana wallets over the last 12 months, including the time before your first snapshot. A dashed line marks when you joined Retina. Deposits in protocols are not included, so this line can sit well below your portfolio value.
 
-Use the date range and value or performance controls to focus the comparison.
+## Missed balances
+
+Sometimes a source leaves a position out of one snapshot. When it is back within 14 days with the same amount and no transaction moved it, Retina fills the gap. The **Missed balances** card in History lists each one, with **Undo** and **Fill in**. Saved snapshots and backups do not change.
 
 ## One snapshot
 
@@ -36,7 +38,7 @@ Choose **Months** in **History**, or [open it directly](https://useretina.xyz/ap
 
 The **Earnings** card shows what your positions earned, measured from your snapshots, with any borrowing cost subtracted. It follows the date range above it. On a protocol or wallet page, the card starts on the first day that protocol or wallet held something.
 
-With **Days** selected, each day is a square in a month calendar with the day's earnings in it. A stronger tint earned more; a red tint cost more than it earned. Select a day, or hover it on a computer, to see what each protocol earned, any borrowing cost, and how much of your earning positions could be measured. **Weeks** and **Months** show the same earnings as bars, split by protocol. The five protocols that earned the most in the range have their own colour, and the rest share one.
+With **Days** selected, each day is a square in a month calendar with the day's earnings in it. A stronger tint earned more; a red tint cost more than it earned. Select a day, or hover it on a computer, to see what each protocol earned, any borrowing cost, and how much of your earning positions could be measured. **Weeks** and **Months** show the same earnings as bars, split by protocol.
 
 Under the calendar, each protocol's earnings for the range are listed with its [Earned APY](/guides/yield-maturities#earned-apy). Select a protocol to open it. Each protocol's page has the same card for that protocol alone.
 
@@ -48,7 +50,7 @@ How a day is counted:
 - A day without a snapshot counts the snapshot before it, for up to a week, and says so.
 - A deposit is never counted as earnings.
 
-The card appears once a position has two snapshots taken at least a day apart. In the percentage view, amounts are shown as a share of what earns.
+The card appears once a position has two snapshots at least a day apart.
 
 ## What Changed
 
