@@ -30,20 +30,34 @@ waiting for your review, or needs another try.
 
 ## Notifications
 
+<<<<<<< HEAD
 Notifications arrive by email, and on Telegram once you connect a chat in **Settings**. Under **Notifications**, each kind of message has its own row with a switch for email and a switch for Telegram, so you can see what is on and where it goes. The snapshot messages cover:
+=======
+Notifications arrive by email, and on Telegram once you connect a chat in **Settings**. While email or Telegram is on, **Settings** lists each kind of notification with its own switch. The list covers:
+>>>>>>> main
 
 - Successful automatic updates
 - Failed updates
 - Updates waiting for review
+<<<<<<< HEAD
+=======
+- A reminder before a position matures
+>>>>>>> main
 
 Your first snapshot's summary offers the email switches once.
 
 Maturity reminders are off until you turn them on. You choose up to two reminders, each from 0 to 90 days before the date; the default is one a week before and one on the day.
 
+<<<<<<< HEAD
 Four more kinds start switched off:
 
 - **Loan close to its limit.** Retina checks supported loans about every five minutes, between snapshots. One message arrives when a loan comes close to its limit, and another only if it gets clearly closer. If Retina loses sight of such a loan for an hour, it tells you once.
 - **Pool position out of range.** For positions with a price range, on Uniswap V3 and exchanges built like it. A message arrives when a position has been out of its range for about 15 minutes and earns no fees. If the price keeps crossing, the next one waits at least 24 hours after the last, then longer, until the position has stayed in range for three days.
+=======
+Three more kinds start switched off:
+
+- **Loan close to its limit.** Retina checks supported loans about every five minutes, between snapshots. One message arrives when a loan comes close to its limit, and another only if it gets clearly closer. If Retina loses sight of such a loan for an hour, it tells you once.
+>>>>>>> main
 - **Something you hold is hit.** A message when a security incident is reported at a protocol you hold money in, or when a stablecoin you hold trades under $0.98 on two price sources for about half an hour. It names its source and the date.
 - **Your week, every Sunday.** On Telegram, on Sunday evening in your time zone: your total, what changed since the week before, what matures next, and the days without a snapshot. The first one comes after five days of snapshots.
 
@@ -81,11 +95,19 @@ The account panel shows your total address, daily capture, and retained-history 
 
 | Plan | Total addresses | Automatic snapshots per day | Manual allowance per day | Retained snapshots |
 | --- | ---: | ---: | ---: | ---: |
+<<<<<<< HEAD
 | Focus | 1 | 1 | 1 | 5,000 |
 | Range | 8 | 2 | 1 | 5,000 |
 | Horizon | 50 | 2 | 1 | 5,000 |
 
 The address limit applies across EVM, Solana, and Polymarket sources together. An automatic slot becomes available for manual use when no automatic run can still use it that day. The **Next Snapshot** card on Home counts that slot in the **Manual** row and shows only the automatic capacity still scheduled for today. Retina keeps successful captures at least 1 hour apart.
+=======
+| Focus | 4, one of each kind | 1 | 1 | 5,000 |
+| Range | 8 | 2 | 1 | 5,000 |
+| Horizon | 50 | 2 | 1 | 5,000 |
+
+The kinds are EVM, Solana, Polymarket and Bitcoin. Range and Horizon take any mix. An automatic slot becomes available for manual use when no automatic run can still use it that day. The **Next Snapshot** card on Home counts that slot in the **Manual** row and shows only the automatic capacity still scheduled for today. Retina keeps successful captures at least 1 hour apart.
+>>>>>>> main
 
 Interactive wallet checks and automatic captures share a separate account data allowance. Retina applies it on the server before contacting a portfolio provider.
 
