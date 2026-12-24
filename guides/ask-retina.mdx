@@ -9,7 +9,7 @@ Retina calculates locally. Pendle comparisons use rates fetched within an hour, 
 
 ## What you can ask
 
-Try "What is my portfolio made of?" or "Where are my funds deployed?"
+Ask in your own words. Ask Retina reads common typing slips and short follow-ups such as "and last month?" or "only on Base". One question can combine a farm, chain, wallet or coin with dates. When a question can be read in more than one way, the answer starts with "I read this as".
 
 Ask "How much do I have through Pendle?" for identified markets across protocols. Ask about "Pendle LPs only" or "PENDLE tokens" separately.
 
@@ -25,10 +25,8 @@ Try "15x LP vs 10x native with 90% eligible" to model points. Use comparable uni
 - Compare $1000 at 2% vs 8% over 90 days.
 - What matures in the next 30 days?
 - How much did I earn last week?
-- When did I last deposit or withdraw?
-- How much gold do I own?
-- Which positions are locked?
 - How much have I borrowed, and against what?
+- How many points do I have? They come from what you typed on **Rewards** and count in no total.
 - What Polymarket positions are open?
 - Which Polymarket positions resolve in 30 days?
 - Which data quality issues should I review?
@@ -48,11 +46,19 @@ Balance records include transfers through the selected snapshot. The median coun
 
 Rank by quoted APY, Earned APY or value. Try “lowest first”, “top 20” or “and on Base?” after a ranking. Change a breakdown with “by protocol”, “by chain” or “as a table”. Reloading clears chat history.
 
-Product answers link to documentation. If Private mode shows “I read this as” with a different question, try rephrasing.
+Product answers link to documentation.
 
 ## Charts and tables
 
-Asset, chain, protocol and wallet breakdowns use Home's ring chart. The legend shows amounts and shares. Whole portfolios include wallet holdings, Polymarket and metals. Above ten slices, smaller entries group together with a full list below. Add "as a table" or "as a chart" to change format. Polymarket profit and loss uses its own chart.
+Ask for a line, bars, a ring or a table, such as "show my balance since November" or "pie of my chains". History needs at least two snapshots. Breakdowns show amounts and shares, and include wallet holdings, Polymarket and metals. Above ten slices, smaller entries group together with a full list below.
+
+## Loans
+
+Ask how far a coin can fall before a loan can be liquidated, how much to add or repay to survive a price, or which loan to repay first. When Retina does not know a lender's limit, the answer says so.
+
+## Protocol facts
+
+Ask what a protocol does, how to withdraw, which audits it publishes, or whether public lists hold past incidents. Answers link to the protocol's own documentation with the date it was read, or say that there are no checked facts. An audit does not remove risk, and Ask Retina gives no safety score.
 
 ## Quoted and earned rates
 
@@ -60,7 +66,7 @@ Ask what a position actually earned and the answer adds [Earned APY](/guides/yie
 
 ## Earnings
 
-Ask what you earned and the answer is in dollars, from the same day-by-day count as the [Earnings calendar](/core/history-performance#earnings). Name a window, such as last week or the last 90 days, or name a protocol to see only its share. When a day has no snapshot of its own, it is counted from the snapshot before it, and the answer says how many days that applies to.
+Ask what you earned and the answer is in dollars, from the same day-by-day count as the [Earnings calendar](/core/history-performance#earnings). Name a window, such as last week or the last 90 days, or name a protocol to see only its share. A day without a snapshot counts the snapshot before it, and the answer says so.
 
 ## Changes over time
 
@@ -72,11 +78,11 @@ Try “Which wallet held Aave V3?” or “Which positions around $5k disappeare
 
 ## Longer requests
 
-A request written as a brief for an analyst, such as "Break down my exposure by asset, chain and protocol" or "Show what matures in the next 7, 30, 60 and 90 days", is read as a whole. Ask Retina answers each analysis it can calculate in its own labelled section, in the order you asked. A request that names only some dimensions, such as only protocols, gets a breakdown for those dimensions only. When a request asks for something Retina does not record, such as oracle dependencies, Polymarket market categories or the terms of a maturity, one note at the end of the answer says so. Retina plans these requests itself in every mode, so a longer request does not use the Cloud AI quota.
+A longer brief, such as "Break down my exposure by asset, chain and protocol", is read as a whole. Each part gets its own section. When a request asks for something Retina does not record, such as oracle dependencies, Polymarket market categories or the terms of a maturity, one note at the end of the answer says so. Longer requests do not use the Cloud AI quota.
 
 ## Choose a mode
 
-Select the mode button beside **New chat**, at the top of Ask Retina, to see the three modes and pick one. Before your first question, the page says where your questions go in the mode you are using. While Local AI downloads its model, its progress shows under the title.
+Select the mode button beside **New chat**, at the top of Ask Retina, to see the three modes and pick one. 
 
 <Tabs>
   <Tab title="Private mode">
@@ -100,4 +106,4 @@ If you name a wallet, protocol, or token that the snapshot does not hold, Ask Re
 
 Microphone dictation is available where the browser supports it. Ask Retina is unavailable in the public one-address preview.
 
-Last verified: 23 December 2026.
+Last verified: 24 December 2026.
