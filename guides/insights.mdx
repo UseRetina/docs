@@ -1,15 +1,18 @@
 ---
-title: "Insights"
+title: "Insights: compare snapshots and forecast your balance"
+sidebarTitle: "Insights"
 description: "Compare saved snapshots, review changes in your portfolio, and explore forecast scenarios in Insights."
 ---
 
 Sign in to Retina and select **Insights** in the navigation. You can also [open Insights directly](https://useretina.xyz/app#insights).
 
+The page has three parts: **What's next** (forecast, **Review**, ways to earn more), **What happened** (comparisons, **What drove the change**, **Earned against quoted**), and **Tools** (**Explore yields**, **Liquidity**).
+
 ## Compare snapshots
 
 Choose a snapshot. **Previous** compares it with its predecessor. Longer periods show weekly changes. Calendar patterns need known transfers. In **Portfolio comparisons**, select **Protocol** to see material Pendle exposure across protocols. For recent LPs, **Compare LP and underlying rates** opens Ask Retina.
 
-**Measured income a day** uses measured rates after measured borrowing costs. Home also uses quotes and excludes borrowing costs. Check **?** for details. Select the **Yield coverage** figure for a list of balances missing from daily income. Use **Unmeasured** to see balances excluded from the estimate. Use **Measured** to see each protocol’s daily contribution. Select a protocol to see individual positions. Compare the dated change in token count or unit value with annualized APY. Market moves can mask interest. Ask “Why is my earned APY negative?” Shared rates combine wallets. Dated changes use one wallet. Search by token, chain or wallet, then use **All protocols** to return. Smaller balances stay in the totals. Search for them or select **Show smaller balances** to see them. Debt coverage shows how much borrowing has a measured cost. Missing costs can make income look too high. For earnings over a period, open **History**.
+**Measured income a day** uses measured rates after measured borrowing costs. Home also uses quotes and excludes borrowing costs. Check **?** for details. Select the **Yield coverage** figure for a list of balances missing from daily income. **Unmeasured** lists balances excluded from the estimate. **Measured** lists each protocol’s daily contribution. Select a protocol to see individual positions. Compare the dated change in token count or unit value with annualized APY. Market moves can mask interest. Ask “Why is my earned APY negative?” Shared rates combine wallets. Dated changes use one wallet. Search by token, chain or wallet, then use **All protocols** to return. Smaller balances stay in the totals. Search or select **Show smaller balances** to see them. Debt coverage shows how much borrowing has a measured cost. Missing costs can make income look too high. For earnings over a period, open **History**.
 
 **Earned against quoted** shows the selected position’s rates. With sparse history, look for dated readings. A line needs three consecutive sample dates with a reading for the same rate. Select **Ask Retina** to compare that position over time.
 
@@ -17,7 +20,7 @@ Choose a snapshot. **Previous** compares it with its predecessor. Longer periods
 
 Ask “Which farms are underperforming?” for up to three open findings ranked by the annual difference if current rates and balances held. This estimate does not measure money lost. Retina checks the 30 days through the selected snapshot, even with **Previous** selected. It requires at least four readings spanning three weeks, no gaps over ten days, and earned APY at least one percentage point below the saved quote at every reading.
 
-Type a question at the bottom of **Review** to open Ask Retina. Try “Where does my income come from?” followed by “By position?” and “What about borrowing costs?”. The last question isolates borrowing costs, even if a protocol also earns interest.
+Type a question at the bottom of **Review** to open Ask Retina. Try “Where does my income come from?”, then “What about borrowing costs?”. The last question isolates borrowing costs, even if a protocol also earns interest.
 
 Open a finding in **Review** to see its evidence. An upcoming maturity shows the positions and saved value grouped by protocol and chain. A question about holding a position shows the earned rate and the latest quote. The table compares earned APY with the average saved quote over 7D, 30D, and since the position first appeared. Missing rates appear as a dash. Select **Ask Retina** to see the same dated comparison in chat. Select **?** beside **Portfolio comparisons** to see how to read the table. **Snapshot briefing** compares the viewed snapshot with the previous one. Select **Ask Retina** in the briefing for a short answer with key figures and upcoming events.
 
@@ -37,9 +40,9 @@ The sections you see depend on your holdings and the evidence available. In **Li
 
 In **Explore yields**, select a wallet holding and enter a minimum pool size to filter available quotes. Sort by **Pool size** or **Quoted APY**. Select **View all** when more than three match. Ask “Which pools match my holdings?” for up to ten results in that order. Explore yields checks supported wallet holdings worth at least $25. A matching symbol and chain do not verify a token contract or your eligibility. Check the fetch date and, where available, compare quoted APY with the 30-day average and the contribution from rewards.
 
-Use **Few rewards** to see pools with reported reward APY from 0% to 0.05%. **Steady rate** shows pools whose 30-day average is at least the current quoted APY. Each filter excludes pools missing the required data. **All** returns to the full list for the selected holding and minimum size. Averages can hide large rate changes.
+Use **Few rewards** to see pools with reported reward APY from 0% to 0.05%. **Steady rate** shows pools whose 30-day average is at least the current quoted APY. Each filter excludes pools missing the required data. **All** returns to the full list for the selected holding and minimum size.
 
-**Existing holdings** adds up positive balances for the same project across networks. Select a linked market to inspect the pool on DefiLlama. Ask Retina uses the selected filters and sort order.
+**Existing holdings** adds up positive balances for the same project across networks. Select a linked market to inspect the pool on DefiLlama.
 
 Select **Compare a switch** and enter the current APY, fees, wait and time horizon. **Compare outcomes** shows the difference versus staying. When several pools qualify, the table uses the same costs and wait for each. Check actual fees, access and withdrawal terms separately. Amounts above 1% of a pool’s deposits need a quote for your deposit size.
 
@@ -47,4 +50,4 @@ The selected pool shows the APY needed to break even after fees and idle days. C
 
 Select **What if rewards stop?** to rank pools by APY without incentives. Ask Retina includes the token, chain, minimum size and active filters. The comparison uses the reported base rate or the quoted rate when rewards are explicitly zero. Missing rewards alone never count as zero.
 
-Last verified: 23 December 2026.
+Last verified: 24 December 2026.

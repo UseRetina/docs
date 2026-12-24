@@ -53,13 +53,13 @@ Open **What Changed** and review wallet activity. For an automatic snapshot, ope
 
 A protocol summary may not have a contract address because the provider reports a combined protocol balance. Retina labels that row with the protocol and shows the contributing wallets instead of presenting it as a token.
 
-Provider errors, token repricing, protocol migrations, missing supplementary data, and real transfers can all change a result. Solana lending totals also changed in September 2026: protocols that were being dropped now report correctly, and loans against unvalued collateral are now excluded. Retina keeps blocking candidates out of saved history until you review them.
+Provider errors, token repricing, protocol migrations, missing supplementary data, and real transfers can all change a result. Retina keeps blocking candidates out of saved history until you review them.
 
 ## A provider check is delayed or stopped
 
 "Retrying shortly" means Retina is pacing calls before they reach the provider. You can close **Updates** while an automatic retry runs. Retina continues it in the background and refreshes the notice on Home when the state changes.
 
-A **partial** row means Retina loaded usable wallet data but one or more supplementary provider reads did not finish. The row action changes to **Retry**. During a bulk check, Retina queues that retry behind the current wallet in the same network family.
+A **partial** row means Retina loaded usable wallet data but one or more supplementary provider reads did not finish. The row action changes to **Retry**.
 
 **Timed out** means a required Solana check took longer than Retina allows. Retina queues one retry instead of saving an incomplete result. **Unavailable** means the read failed rather than responding slowly.
 
@@ -75,7 +75,7 @@ A message beginning **"Partial Solana coverage"** means Retina read the wallet a
 
 **Borrowing against collateral that could not be valued.** Some principal tokens and senior tranches have no published price. When a provider values a loan's collateral at zero but still reports its debt, counting that debt alone would subtract money you have not lost. Retina leaves the whole loan out and names the protocol. The same applies when reported debt exceeds collateral by more than ten times, which every lending protocol liquidates long before, so the figure is an upstream error rather than a position.
 
-**A holding with no identifiable token.** A provider can report a lending deposit that names no token yet carries a value, once in the quintillions of dollars. Retina cannot check a value it cannot tie to a token, so it leaves that loan or deposit out and names the protocol.
+**A holding with no identifiable token.** A provider can report a lending deposit that names no token yet carries a value. Retina cannot check a value it cannot tie to a token, so it leaves that loan or deposit out and names the protocol.
 
 **Liquidity priced without its underlying tokens.** The position is counted and its value is understated.
 

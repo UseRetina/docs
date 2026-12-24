@@ -24,6 +24,10 @@ The **Wallet tokens, past year** card adds up the tokens held across your EVM an
 
 Use the date range and value or performance controls to focus the comparison.
 
+## One month on one page
+
+Choose **Months** in **History**, or [open it directly](https://useretina.xyz/app#history/months), to see one calendar month: its value and change, earnings after borrowing costs, known deposits and withdrawals, earnings by protocol, and asset split. **Print or save as PDF** prints it on white paper. The percentage view hides dollar amounts on paper too.
+
 ## Earnings
 
 The **Earnings** card shows what your positions earned, measured from your snapshots, with any borrowing cost subtracted. It follows the date range above it. On a protocol or wallet page, the card starts on the first day that protocol or wallet held something.
@@ -38,7 +42,7 @@ How a day is counted:
 - When a day cannot be measured, the position keeps its last measured rate for up to 30 days, so a gap in measurement does not look like a fall in income.
 - A position's first day, before it can be measured, uses its first measured rate.
 - A day without a snapshot counts the snapshot before it, for up to a week, and says so.
-- A deposit makes the following days larger because more money is earning. It is never counted as earnings.
+- A deposit is never counted as earnings.
 
 The card appears once a position has two snapshots taken at least a day apart. In the percentage view, amounts are shown as a share of what earns.
 
@@ -63,15 +67,13 @@ When you add a wallet, the balance it brings does not count as performance. Any 
 
 Money sent to an address you have not added counts as money taken out. Add that address before the next snapshot and the transfer counts as a move between your own wallets; add the address later and the transfer stays money taken out, while the new wallet's balance counts as a wallet that appeared. A wallet's transactions from before you added the wallet never count.
 
-Retina shows uncertainty instead of turning an incomplete explanation into a precise claim.
-
 ## Activity
 
 Open **History**, then choose **Activity** to inspect on-chain activity across tracked EVM, Solana, and Hyperliquid addresses.
 
-Filter by wallet, network, direction, classification, or date. Retina removes routine approvals and common noise so the list stays focused on portfolio-relevant events. Scam tokens named after a web address are left out.
+Filter by wallet, network, direction, classification, or date. Routine approvals and scam tokens named after a web address are left out.
 
-Each row shows the chain with its logo and the app involved. A bridge between two of your wallets appears as one row, such as **Bridged 500 USDC** from Base to Arbitrum, with both chains and both apps the bridge used. So does a bridge that delivers a different token, such as MON sent on Monad and USDT received on Ethereum. When a transaction does not name its app, Retina names it after the contract the money went to or came from, as long as your portfolio already knows that contract from another transaction or from a position you hold. A deposit sent straight to a pool you hold, for example, appears as a move into that protocol and does not count as money leaving your portfolio. A deposit, withdrawal or stake that names no app appears as a protocol move marked for you to check.
+Each row shows the chain with its logo and the app involved. A bridge between two of your wallets appears as one row, such as **Bridged 500 USDC** from Base to Arbitrum, with both chains and both apps the bridge used. So does a bridge that delivers a different token, such as MON sent on Monad and USDT received on Ethereum. When a transaction does not name its app, Retina names it after the contract the money went to or came from, as long as your portfolio already knows that contract from another transaction or from a position you hold. A deposit, withdrawal or stake that names no app appears as a protocol move marked for you to check.
 
 ## Correct a classification
 
@@ -91,4 +93,4 @@ Open **Settings**, then **Portfolio performance**, to choose:
 
 Beside the return choice, **Ask Retina** explains time-weighted and money-weighted return with your own figures: both returns over your history, the money you added and took out, and why the two differ.
 
-Last verified: 23 December 2026.
+Last verified: 24 December 2026.
