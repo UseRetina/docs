@@ -48,27 +48,27 @@ Retina does not count a wallet it could not read as empty, and it tries to compl
 - A wallet that did not load completely is read again in the same run, about 1.5 and 8 minutes later.
 - When the source for a whole chain is down, Retina keeps trying that chain for up to 100 minutes.
 - A wallet still incomplete after that is read again 15, 30, 50, 75 and 100 minutes after the snapshot started. A read that completes it saves the snapshot at its own time.
-- If a wallet still can't be read in full by then, the snapshot is saved with that wallet's last value, and **Wallets** says which day it is from. When too much of the portfolio would be older, Retina leaves that snapshot for the next one or your review.
+- If a wallet still can't be read in full by then, the snapshot is saved with that wallet's last value, and **Wallets** says which day it is from. If that would be too much of the portfolio, the snapshot waits for your review.
 - Your first snapshot is always saved, with a note for anything that could not be read.
 
 - A balance change waits for your review only at 5% of the portfolio and $5,000; a smaller one is saved with its reason.
 - Later automatic updates can continue while an earlier capture waits for review.
-- When a later capture is paused by the same change, one review covers both captures. Saving that review saves both captures in the order they were taken, and discarding the review discards both.
+- When a later capture is paused by the same change, one review covers both: saving saves both, discarding discards both.
 - A paused capture is confirmed when an automatic update at least 6 hours later reads the same change. Retina then saves both, and every earlier paused capture that reads the same, oldest first.
-- A capture paused by a different change gets its own review. Save or discard the earlier review first, so both captures can stay in history.
-- An unsaved capture taken before a snapshot that is already saved can no longer be added to history, and Retina removes that capture from **Updates**.
+- A capture paused by a different change gets its own review. Answer the earlier one first, so both can stay in history.
+- An unsaved capture older than a saved snapshot can no longer be added, and leaves **Updates**.
 
 Open **Updates** when Retina reports that a snapshot needs review.
 
-The review shows the previous snapshot and the one being reviewed, each with its number and total, then identifies each balance that caused the pause and why it did. Each changed wallet shows its label, shortened address, previous value, new value, and contribution to the change.
+The review shows both snapshots with their totals, each balance that caused the pause and why, and for each changed wallet its previous and new value.
 
-When a wallet did not load completely, its row says what did not load and what that means for the total, with the wallet's value last time and now, and where the change came from. Changes in Polymarket and metals never pause a snapshot.
+When a wallet did not load completely, its row says what did not load and what that means for the total. Changes in Polymarket and metals never pause a snapshot.
 
-A snapshot saved while a wallet did not load completely gets a note in **Updates**. The note names the wallet, says what did not load, and stays until you dismiss it.
+A snapshot saved like that gets a note in **Updates**, which stays until you dismiss it.
 
-When wallets did not load completely, the review offers **Check again now**, **Save as it is** and **Discard** for the whole snapshot. For a balance that changed sharply, choose **Use this value** or **Check again** for each one; Retina rechecks only the wallets connected to the balances you selected and saves the snapshot after the remaining checks pass.
+When wallets did not load completely, the review offers **Check again now**, **Save as it is** and **Discard** for the whole snapshot. For a balance that changed sharply, choose **Use this value** or **Check again** for each one; Retina rechecks only the wallets behind the balances you selected.
 
-**Check again** is available for 1 hour and 55 minutes after a snapshot's wallets were first read; a later read would put a later balance into an older snapshot. An older review offers **Save snapshot**, which keeps the values as read, and **Discard snapshot**, which leaves that time out of history. When a wallet did not load completely, **Discard snapshot** is highlighted, so every saved total stays complete.
+**Check again** is available for 1 hour and 55 minutes after a snapshot's wallets were first read; a later read would put a later balance into an older snapshot. An older review offers **Save snapshot**, which keeps the values as read, and **Discard snapshot**, which leaves that time out of history.
 
 ## Snapshot allowances
 
