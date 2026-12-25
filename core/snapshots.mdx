@@ -41,7 +41,7 @@ Pendle positions have one exception. When Pendle cannot be reached, Retina keeps
 
 A Pendle position that no longer appears in your wallet data, with no transaction to explain the change, is left out of the snapshot when the position is worth at most 0.1% of your portfolio. A small position that no source can price keeps the value per token Pendle last gave it, within the same 0.1%. A larger position in either case waits until Pendle can be reached.
 
-A wallet that still cannot be read after the automatic retries does not stop the snapshot. Retina keeps what the wallet held in the last snapshot, for up to 72 hours after it was read, and the wallet's page shows the day of that value. The kept wallets may hold at most 25% of the portfolio, or 50% on a repeated snapshot. Polymarket wallets have no such limit. A new wallet must be read once first.
+A wallet that still cannot be read after the automatic retries does not stop the snapshot. Retina keeps what the wallet held in the last snapshot, for up to 30 days after it was read, and Wallets shows the day of that value. Kept wallets outside Polymarket may hold at most 25% of the portfolio, or 50% on a repeated snapshot. A new wallet that cannot be read is named in Wallets until it is read.
 
 ## Review before saving
 
