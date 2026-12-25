@@ -1,0 +1,41 @@
+name: Is Retina up
+
+# Looks at Retina from outside Cloudflare, so a full outage is noticed too.
+# Retina reports everything smaller by itself. GitHub mails a failed run; while
+# it lasts, one run in six hours fails.
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+
+concurrency:
+  group: retina-health
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Ask three times, a minute and a half apart
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for try in 1 2 3; do
+            answer=$(curl -sS --max-time 20 -w '\n%{http_code}' https://useretina.xyz/api/public/health 2>&1 || true)
+            code=$(tail -n 1 <<<"$answer")
+            echo "$answer"
+            [ "$code" = 200 ] && exit 0
+            [ "$try" = 3 ] || sleep 90
+          done
+          since=$(date -u -d '6 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          told=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/retina-health.yml/runs?status=failure&created=%3E$since&per_page=1" --jq .total_count || echo 0)
+          if [ "${told:-0}" -gt 0 ]; then
+            echo "::warning::Still down. Already reported in the last six hours."
+            exit 0
+          fi
+          echo "::error::Retina does not answer that it is well: https://useretina.xyz/ops"
+          exit 1
