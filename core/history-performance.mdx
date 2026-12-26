@@ -15,10 +15,12 @@ You can inspect:
 - What your positions earned each day, in the Earnings calendar
 - Raw value change and flow-adjusted performance
 - Net invested capital
-- Best and worst snapshot intervals
+- Best change, worst change and average a day, without deposits and withdrawals where Retina knows them
 - Asset mix over time
 - Polymarket and locked-capital changes
 - The snapshot ledger, with open, rename, select, export, and delete actions; on a phone, each snapshot is one line, and tapping it opens the snapshot
+
+When you added or took out money, History shows your performance first: what your holdings gained or lost without that money. Below it you see how much you added or took out, and the change in all. If some transfers may be missing, History says so.
 
 The **Wallet tokens, past year** card adds up the tokens held across your EVM and Solana wallets over the last 12 months, including the time before your first snapshot. A dashed line marks when you joined Retina. Deposits in protocols are not included, so this line can sit well below your portfolio value.
 
@@ -28,11 +30,11 @@ Sometimes a source leaves a position out of one snapshot. When it is back within
 
 ## One snapshot
 
-Select a snapshot in **History** to open its page. It shows the total, the change since the snapshot before it, the locked share, the top protocol and the wallets. Below are changes by asset, protocol and wallet, the asset split, watchlist prices then and now, and the largest positions. A Polymarket card appears when that snapshot holds Polymarket money.
+Select a snapshot in **History** to open its page. It shows the total, the change since the snapshot before it, the locked share, the top protocol and the wallets. Below are changes by asset, protocol and wallet, the asset split, watchlist prices then and now, and the largest positions.
 
 ## One month on one page
 
-Choose **Months** in **History**, or [open it directly](https://useretina.xyz/app#history/months), to see one calendar month: its value and change, earnings after borrowing costs, known deposits and withdrawals, earnings by protocol, and asset split. **Print or save as PDF** prints it on white paper. The percentage view hides dollar amounts on paper too.
+Choose **Months** in **History**, or [open it directly](https://useretina.xyz/app#history/months), to see one calendar month: its value and change, earnings after borrowing costs, known deposits and withdrawals, earnings by protocol, and asset split. **Print or save as PDF** prints it on white paper.
 
 ## Earnings
 
@@ -40,7 +42,7 @@ The **Earnings** card shows what your positions earned, measured from your snaps
 
 With **Days** selected, each day is a square in a month calendar with the day's earnings in it. A stronger tint earned more; a red tint cost more than it earned. Select a day, or hover it on a computer, to see what each protocol earned, any borrowing cost, and how much of your earning positions could be measured. **Weeks** and **Months** show the same earnings as bars, split by protocol.
 
-Under the calendar, each protocol's earnings for the range are listed with its [Earned APY](/guides/yield-maturities#earned-apy). Select a protocol to open it. Each protocol's page has the same card for that protocol alone.
+Under the calendar, each protocol's earnings for the range are listed with its [Earned APY](/guides/yield-maturities#earned-apy). Each protocol's page has the same card for that protocol alone.
 
 How a day is counted:
 
@@ -79,11 +81,11 @@ Open **History**, then choose **Activity** to inspect on-chain activity across t
 
 Filter by wallet, network, direction, classification, or date. Routine approvals and scam tokens named after a web address are left out.
 
-Each row shows the chain with its logo and the app involved. A bridge between two of your wallets appears as one row, such as **Bridged 500 USDC** from Base to Arbitrum, with both chains and both apps the bridge used. So does a bridge that delivers a different token, such as MON sent on Monad and USDT received on Ethereum. When a transaction does not name its app, Retina uses the name of its contract if your portfolio already knows that contract. A deposit, withdrawal or stake that names no app appears as a protocol move marked for you to check.
+Each row shows the chain with its logo and the app involved. A bridge between two of your wallets appears as one row, such as **Bridged 500 USDC** from Base to Arbitrum, with both chains and both apps the bridge used. So does a bridge that delivers a different token. When a transaction does not name its app, Retina uses the name of its contract if your portfolio already knows that contract. A deposit, withdrawal or stake that names no app appears as a protocol move marked for you to check.
 
 ## Correct a classification
 
-When Retina reads an activity item wrongly, change its category, or create a rule for that counterparty. On a phone, tap a transaction to see its details and change its category.
+When Retina reads an activity item wrongly, change its category, or create a rule for that counterparty.
 
 Changes update performance. They do not rewrite the underlying on-chain transaction or a saved snapshot.
 
