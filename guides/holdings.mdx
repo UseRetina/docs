@@ -39,13 +39,15 @@ A data source sometimes keeps listing a protocol position after you withdraw it.
 
 To enter a position by hand, select **Add** in Positions.
 
-When a snapshot starts tracking a position you entered by hand, Retina removes the manual entry, so the same holding is counted once. Retina does this when the tracked amount in the same protocol and wallet is within 1% of your entry, or, with **Remove this entry when Retina starts tracking the position** switched on (the default), between 80% and 125% of it. Home and the Positions view name the entry that was removed, and ask what to do when the amounts differ more than that. Choose **Keep both** for different holdings. The **Manual** source filter lists every position you entered by hand.
+When a snapshot starts tracking a position you entered by hand, Retina removes the manual entry. It does this when the tracked amount in the same protocol and wallet is within 1% of your entry, or, with **Remove this entry when Retina starts tracking the position** on (the default), between 80% and 125%. Home and the Positions view name the entry that was removed, and ask what to do when the amounts differ more than that. Choose **Keep both** for different holdings. The **Manual** source filter lists every position you entered by hand.
 
 ## Loan limits
 
-A loan's limit is the point where the protocol can sell the collateral to repay the debt. Open a position, or a protocol or wallet page, to see how far away it is, for example: ETH can fall 28% before this loan reaches its limit. When both sides follow the same price, the sentence compares the two: wstETH can fall 3.1% against WETH.
+A loan's limit is the point where the protocol can sell the collateral to repay the debt. Open a position, or a protocol or wallet page, to see how far away it is, such as: ETH can fall 28% before this loan reaches its limit. When both sides follow the same price, it compares the two.
 
 **Watched** means Retina checks the loan between snapshots: Aave, Spark, Morpho, Compound, Euler, Fluid, Venus, Moonwell, Curvance, HyperLend, HypurrFi, Tydro, ZeroLend, Seamless, Sky, Lista, Jupiter Lend and Kamino. For other lenders Retina shows the figure from your last snapshot or says it cannot be read. Prices can move faster than any check.
+
+**Message me near a limit** on the **Loan limits** card turns on the loan message from **Settings**, **Notifications**.
 
 ## Protocols
 
