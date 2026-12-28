@@ -34,13 +34,15 @@ waiting for your review, or needs another try.
 
 Notifications arrive by email, and on Telegram once you connect a chat in **Settings**. Under **Notifications**, each kind of message has a switch for email and one for Telegram. Snapshot messages say one failed, needs your review or was saved.
 
-Five kinds are on from the start and come only when they apply to your portfolio. Each has a button that turns off that kind, without signing in. Turn it on again in **Settings**.
+Five kinds are on from the start and come only when they apply. Each has a button to turn that kind off without signing in.
 
-- **Loan near its limit.** Retina checks supported loans about every five minutes. One message arrives when a loan comes close, and another only if it gets clearly closer. If Retina can't read such a loan for an hour, it tells you.
+- **Loan near its limit.** Retina checks supported loans about every five minutes. One message arrives when a loan comes close, and another only if it gets clearly closer. It also tells you when such a loan can't be read for an hour.
 - **Pool out of range.** For Uniswap V3 and exchanges built like it. A message arrives when a position has earned no fees for about 15 minutes because it is out of its range. If the price keeps crossing, the next one waits at least 24 hours after the last, then longer, until the position has stayed in range for three days.
 - **Holding in trouble.** When a security incident is reported at a protocol you hold money in, or when a stablecoin you hold trades under $0.98 on two price sources for about half an hour. Also a paused lending market, a deposit you can't withdraw because everything is lent out, and a staked or wrapped token well under its usual price.
 - **Maturity reminder.** Up to two, each 0 to 90 days before the date. Default: a week before and on the day.
-- **Weekly summary.** On Sunday evening in your time zone: what your money made that week, with deposits and withdrawals apart, and what matures next. The email has percentages and no amounts; Telegram has your total. It starts after five days of snapshots.
+- **Weekly summary.** On Sunday evening: what your money made that week, with deposits and withdrawals apart, and what matures next. The email has percentages and no amounts; Telegram has your total. It starts after five days of snapshots.
+
+Loans and pool ranges are watched even when daily snapshots are off. Other alerts stop two weeks after your last snapshot. After a plan ends, all of them do.
 
 ## Review protection
 
