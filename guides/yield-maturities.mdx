@@ -3,7 +3,7 @@ title: "Yield and maturities"
 description: "Review quoted and earned APY, estimated income, locked capital, and upcoming maturity and unlock dates across every position in your portfolio."
 ---
 
-Retina combines yield and maturity information with each position's value, wallet, and protocol context.
+Retina shows yield and maturity with each position's value, wallet, and protocol.
 
 ## Review yield
 
@@ -24,16 +24,16 @@ Wallet balances count toward portfolio value. A dash means no reliable rate.
 The **Totals** row averages each rate over the money that has one. A position showing a dash is left out, because its rate is unknown; a known rate of 0% still counts. Hover a total to see how much it covers.
 
 <Note>
-Estimated daily income assumes the rate behind it remains constant over the calculation period. Actual rates, fees, incentives, and token values can change.
+Estimated daily income assumes the rate behind it stays the same. Rates, fees and token values change.
 </Note>
 
 ## Earned APY
 
 Earned APY is measured from your own snapshots over the last 30 days. For each position, Retina follows how its balance grows, or how much each token becomes worth against the asset underneath it. Deposits and withdrawals do not count as earnings, and neither does the price of the asset itself moving, such as ETH rising.
 
-An Earned APY can appear after two snapshots about a day apart. Wallets holding the same vault share or Pendle LP share a rate. If the shared history is too uneven to measure, Retina leaves that rate blank across wallets. Earnings count only the days each wallet held the token. A new position's first rates rest on only a few snapshots, so they can move a lot from one day to the next and settle as more snapshots arrive. Negative rates are shown as measured.
+An Earned APY can appear after two snapshots about a day apart. In an account's first week, Home shows what the **last 7 days** earned, read from the protocols, when that covers at least half of what earns. Wallets holding the same vault share or Pendle LP share a rate. If the shared history is too uneven to measure, Retina leaves that rate blank across wallets. Earnings count only the days each wallet held the token. A new position's first rates can move a lot from day to day and settle as more snapshots arrive. Negative rates are shown as measured.
 
-In a position's first week, Retina shows any rate between -50% and 50%. After that, Retina shows a dash when the snapshots disagree on the rate by more than 5 percentage points. An Earned APY of 0.00% means the position earned nothing. A deposit whose reported balance only moves in sudden jumps, as some tranche and vault positions do, cannot be measured and shows a dash. Real yield, including a token that reprices as its protocol earns, builds up in small daily steps and counts in full. A jump of more than 1% in what a token is worth within a single day is treated as a data error, such as a price feed correcting itself, and left out of the rate in either direction. Your portfolio value and History still include it.
+In a position's first week, Retina shows rates between -50% and 50%. After that, Retina shows a dash when the snapshots disagree on the rate by more than 5 percentage points. An Earned APY of 0.00% means the position earned nothing. A deposit whose reported balance only moves in sudden jumps, as some tranche and vault positions do, cannot be measured and shows a dash. Real yield, including a token that reprices as its protocol earns, builds up in small daily steps and counts in full. A jump of more than 1% in what a token is worth within a single day is treated as a data error, such as a price feed correcting itself, and left out of the rate in either direction. Your portfolio value and History still include it.
 
 A lent, staked or borrowed altcoin is measured when its balance grows by itself: earning 1% more LINK counts, LINK's price does not. A staking token such as sENA or sAVAX keeps its balance and gains in worth instead, so Retina saves the rate its contract states with each new snapshot and measures how that rate grows. A Pendle PT or LP on an altcoin or a tokenized stock is measured against the asset it pays out, from the first snapshots that record that asset's price.
 
@@ -41,13 +41,13 @@ Coins held in a wallet, staking tokens whose contract states no rate, Pendle YT 
 
 A token on another currency is measured in that currency, so a currency falling against the dollar counts as a price move, as ETH falling does for an ETH token. Brix's wiTRY, for example, is measured in Turkish lira at the European Central Bank's daily rates. Jupiter's JLP is measured against the assets in its pool, in the proportions Jupiter reports for the pool: SOL, ETH, BTC and stablecoins. JLP's Earned APY is what it gained beyond those assets, from trading fees and traders' losses.
 
-A protocol's Earned APY is weighted by position value. It appears only when positions holding at least half of what you supply to that protocol have a measured rate. On a protocol's page, a borrowed position shows what borrowing cost over the same 30 days, listed as **Borrow cost**.
+A protocol's Earned APY is weighted by position value. It appears only when positions holding at least half of what you supply to that protocol have a measured rate. On a protocol's page, **Borrow cost** is what a borrowed position cost over the same 30 days.
 
-When you view an older snapshot, Earned APY covers the 30 days before that snapshot. Past earnings do not guarantee future return.
+On an older snapshot, Earned APY covers the 30 days before it. Past earnings do not guarantee future return.
 
 ## Review maturities
 
-Open **Maturities** to see every position with a known unlock, redemption, or resolution date.
+**Maturities** shows every position with a known unlock, redemption, or resolution date.
 
 The page includes:
 
