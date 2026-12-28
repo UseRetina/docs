@@ -5,7 +5,7 @@ description: "Understand account sync, multi-device restore, automatic snapshots
 
 Retina keeps a browser working copy and a cloud account copy of a signed-in portfolio. New snapshots sync to the account so your history can be restored elsewhere.
 
-Automatic updates are optional.
+You can turn automatic updates off.
 
 ## Use Retina on another device
 
@@ -13,9 +13,11 @@ Sign in with a method linked to the same Retina account. When the browser has no
 
 When the browser and account already contain different histories, Retina pauses before replacing anything. You can keep the browser version, download a backup, or use the account version.
 
-## Turn on automatic updates
+## Change or stop automatic updates
 
-Open **Settings** with the gear at the top right, or from the top-right menu on a phone, and turn on **Automatic snapshots**. The schedule appears below the switch. Choose:
+When you save your first snapshot, daily snapshots are on. The next one comes a day later at the same hour. After 30 days without a visit they pause, and Retina tells you five days before. Everything saved stays, and they start again the next time you open Retina. Paid plans are never paused.
+
+In **Settings**, under **Snapshots**, turn **Automatic snapshots** off or choose:
 
 - The capture time
 - Your timezone
@@ -34,7 +36,7 @@ Notifications arrive by email, and on Telegram once you connect a chat in **Sett
 
 Five kinds are on from the start and come only when they apply to your portfolio. Each has a button that turns off that kind, without signing in. Turn it on again in **Settings**.
 
-- **Loan near its limit.** Retina checks supported loans about every five minutes. One message arrives when a loan comes close, and another only if it gets clearly closer. If Retina loses sight of such a loan for an hour, it tells you once.
+- **Loan near its limit.** Retina checks supported loans about every five minutes. One message arrives when a loan comes close, and another only if it gets clearly closer. If Retina can't read such a loan for an hour, it tells you.
 - **Pool out of range.** For Uniswap V3 and exchanges built like it. A message arrives when a position has earned no fees for about 15 minutes because it is out of its range. If the price keeps crossing, the next one waits at least 24 hours after the last, then longer, until the position has stayed in range for three days.
 - **Holding in trouble.** When a security incident is reported at a protocol you hold money in, or when a stablecoin you hold trades under $0.98 on two price sources for about half an hour. Also a paused lending market, a deposit you can't withdraw because everything is lent out, and a staked or wrapped token well under its usual price.
 - **Maturity reminder.** Up to two, each 0 to 90 days before the date. The default is a week before and on the day.
@@ -57,17 +59,15 @@ Retina does not count a wallet it could not read as empty, and it tries to compl
 - A capture paused by a different change gets its own review. Answer the earlier one first, so both can stay in history.
 - An unsaved capture older than a saved snapshot can no longer be added, and leaves **Updates**.
 
-Open **Updates** when Retina reports that a snapshot needs review.
-
-The review shows both snapshots with their totals, each balance that caused the pause and why, and for each changed wallet its previous and new value.
+The review shows both totals, each balance that caused the pause and why, and each changed wallet's previous and new value.
 
 When a wallet did not load completely, its row says what did not load and what that means for the total. Changes in Polymarket and metals never pause a snapshot.
 
 A snapshot saved like that gets a note in **Updates**, which stays until you dismiss it.
 
-When wallets did not load completely, the review offers **Check again now**, **Save as it is** and **Discard** for the whole snapshot. For a balance that changed sharply, choose **Use this value** or **Check again** for each one; Retina rechecks only the wallets behind the balances you selected.
+For those, the review offers **Check again now**, **Save as it is** and **Discard** for the whole snapshot. For a balance that changed sharply, choose **Use this value** or **Check again** for each one; Retina rechecks only the wallets behind the balances you selected.
 
-**Check again** is available for 1 hour and 55 minutes after a snapshot's wallets were first read; a later read would put a later balance into an older snapshot. An older review offers **Save snapshot**, which keeps the values as read, and **Discard snapshot**, which leaves that time out of history.
+**Check again** is available for 1 hour and 55 minutes after a snapshot's wallets were first read. An older review offers **Save snapshot**, which keeps the values as read, and **Discard snapshot**, which leaves that time out of history.
 
 ## Snapshot allowances
 
