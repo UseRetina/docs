@@ -39,7 +39,7 @@ Five kinds are on from the start and come only when they apply to your portfolio
 - **Loan near its limit.** Retina checks supported loans about every five minutes. One message arrives when a loan comes close, and another only if it gets clearly closer. If Retina can't read such a loan for an hour, it tells you.
 - **Pool out of range.** For Uniswap V3 and exchanges built like it. A message arrives when a position has earned no fees for about 15 minutes because it is out of its range. If the price keeps crossing, the next one waits at least 24 hours after the last, then longer, until the position has stayed in range for three days.
 - **Holding in trouble.** When a security incident is reported at a protocol you hold money in, or when a stablecoin you hold trades under $0.98 on two price sources for about half an hour. Also a paused lending market, a deposit you can't withdraw because everything is lent out, and a staked or wrapped token well under its usual price.
-- **Maturity reminder.** Up to two, each 0 to 90 days before the date. The default is a week before and on the day.
+- **Maturity reminder.** Up to two, each 0 to 90 days before the date. Default: a week before and on the day.
 - **Weekly summary.** On Sunday evening in your time zone: what your money made that week, with deposits and withdrawals apart, and what matures next. The email has percentages and no amounts; Telegram has your total. It starts after five days of snapshots.
 
 ## Review protection
@@ -47,7 +47,7 @@ Five kinds are on from the start and come only when they apply to your portfolio
 Retina does not count a wallet it could not read as empty, and it tries to complete each update before asking you. The wallets in one snapshot can be read up to two hours apart.
 
 - A wallet that did not load completely is read again in the same run, about 1.5 and 8 minutes later.
-- When the source for a whole chain is down, Retina keeps trying that chain for up to 100 minutes.
+- When the source for a whole chain is down, Retina keeps trying that chain for 100 minutes.
 - A wallet still incomplete after that is read again 15, 30, 50, 75 and 100 minutes after the snapshot started. A read that completes it saves the snapshot at its own time.
 - If a wallet still can't be read in full by then, the snapshot is saved with that wallet's last value, and **Wallets** says which day it is from. If that would be too much of the portfolio, the snapshot waits for your review.
 - Your first snapshot is always saved, with a note for anything that could not be read.
