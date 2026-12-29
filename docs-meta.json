@@ -7,7 +7,7 @@
     "getting-started/add-what-you-track": { "verifiedAt": "2026-09-14", "verifiedAgainst": "cf3eb2f2907a75e50e91c488a80ad34b0e966fd2" },
     "core/snapshots": { "verifiedAt": "2026-09-21", "verifiedAgainst": "a86227df1d9dbfa4901a68c9234f417cb2727fa6" },
     "core/history-performance": { "verifiedAt": "2026-12-23", "verifiedAgainst": "2deb5341e81b20aad23793ef3a03cd89e88a6a5b" },
-    "core/cloud-automatic-updates": { "verifiedAt": "2026-09-21", "verifiedAgainst": "a86227df1d9dbfa4901a68c9234f417cb2727fa6" },
+    "core/cloud-automatic-updates": { "verifiedAt": "2026-12-29", "verifiedAgainst": "f7b221960b7595e0c6447b559d1c2ba83d9fb33b" },
     "guides/home": { "verifiedAt": "2026-12-21", "verifiedAgainst": "474820e8c10e9e7214e4cc77ceb5e32e589057e5" },
     "guides/insights": { "verifiedAt": "2026-12-23", "verifiedAgainst": "c016d32d15acb18885c4ae8dfcd058bc8cc01d81" },
     "guides/holdings": { "verifiedAt": "2026-12-21", "verifiedAgainst": "474820e8c10e9e7214e4cc77ceb5e32e589057e5" },
